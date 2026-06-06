@@ -13,7 +13,7 @@ https://github.com/PRASHANTHBABU0936/Matchmaker-Dashboard
 ## 🔐 Demo Credentials
 
 Username: admin
-Password: 123456
+Password: password
 
 ---
 
