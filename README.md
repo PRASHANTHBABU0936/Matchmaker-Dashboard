@@ -1,37 +1,130 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 💖 Matchmaker Dashboard MVP
 
-## Getting Started
+## 🚀 Live Demo
 
-First, run the development server:
+https://matchmaker-dashboard-red.vercel.app/dashboard
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 📂 GitHub Repository
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+https://github.com/PRASHANTHBABU0936/Matchmaker-Dashboard
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🔐 Demo Credentials
 
+Username: admin
+Password: 123456
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
+## 📌 Project Overview
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+This project is a Matchmaker Dashboard MVP designed to help matchmaking teams efficiently manage customers, track their journey, and assign compatible matches. The dashboard provides an intuitive interface for viewing verified profiles, analyzing compatibility, and managing matchmaking workflows in a scalable way.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+## ✨ Features
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### 🔑 Authentication
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+* Basic login system for matchmakers
+
+### 📊 Dashboard
+
+* View all assigned customers
+* Key details: Name, Age, City, Marital Status, Status Tag
+
+### 👤 Customer Detail View
+
+* Full biodata including:
+
+  * Personal details (Name, Age, Gender, Location)
+  * Professional details (Company, Income, Education)
+  * Preferences (Kids, Relocation, Pets)
+  * Cultural attributes (Religion, Caste, Languages)
+
+### ❤️ Matchmaking System
+
+* Suggests potential matches dynamically
+* Gender-specific matching logic implemented
+
+### 🤖 AI Integration
+
+* Match scoring with explanation (e.g., "High Potential Match")
+* Helps matchmakers understand *why* a match is recommended
+
+### 📩 Match Action
+
+* “Send Match” button
+* Simulates sending match via toast/modal
+
+---
+
+## 🧠 Tech Stack
+
+* **Frontend & Backend:** Next.js (Fullstack)
+* **Styling:** CSS Modules
+* **Data:** Static JSON (mock profiles)
+* **AI:** OpenAI API (for scoring / explanations)
+* **Hosting:** Vercel
+
+---
+
+## ⚙️ Matching Logic
+
+### 👨 For Male Customers:
+
+* Matches with women who are:
+
+  * Younger
+  * Shorter
+  * Lower or similar income
+  * Matching preference on children
+
+### 👩 For Female Customers:
+
+* Matches based on:
+
+  * Profession compatibility
+  * Relocation preferences
+  * Lifestyle & value alignment
+  * Long-term compatibility factors
+
+---
+
+## 🤖 AI Usage
+
+AI is used to enhance the matchmaking experience by:
+
+* Generating match scores (e.g., High / Medium / Low compatibility)
+* Providing contextual explanations for matches
+* Assisting matchmakers in making better decisions
+* (Optional) Generating personalized intro messages
+
+---
+
+## 📊 Assumptions Made
+
+* Preferences are simplified into structured logic
+* Income, height, and age are treated as primary filters
+* Cultural compatibility is approximated using basic fields
+* AI scoring is rule-based + prompt-enhanced
+* Static dataset used for MVP scalability
+
+---
+
+## 📈 Future Improvements
+
+* Real database integration (MongoDB / Firebase)
+* Advanced AI-based compatibility (ML models)
+* Real-time chat between matches
+* Matchmaker analytics dashboard
+* Better personalization engine
+
+---
+
+## 🎯 Conclusion
+
+This MVP demonstrates a scalable and practical matchmaking system combining structured logic with AI enhancements. It provides a strong foundation for building a real-world matchmaking product.
+
+---
